@@ -1,0 +1,8 @@
+# Ignore Windows reserved nul file
+nul
+
+# Ignore Visual Studio and temporary files
+.vs/
+.claude/
+bin/
+obj/
